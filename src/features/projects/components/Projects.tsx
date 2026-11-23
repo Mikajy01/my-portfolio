@@ -8,6 +8,7 @@ import projectsEn from "../data/projects.en.json";
 import { useLanguage } from "../../../shared/context/LanguageContext";
 
 const PROJECT_META: Record<string, { categoryFr: string; categoryEn: string; year: string }> = {
+  "rythmo": { categoryFr: "Application mobile & SaaS", categoryEn: "Mobile app & SaaS", year: "2026" },
   "educore": { categoryFr: "ERP académique", categoryEn: "Academic ERP", year: "2025" },
   "espm": { categoryFr: "Site institutionnel", categoryEn: "Institutional site", year: "2025" },
   "hotel-management-system": { categoryFr: "Plateforme SaaS", categoryEn: "SaaS platform", year: "2024" },

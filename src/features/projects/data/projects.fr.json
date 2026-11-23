@@ -1,5 +1,56 @@
 [
   {
+    "id": "rythmo",
+    "title": "Rythmo – Coach de budget quotidien",
+    "description": "Un coach de budget qui répartit le mois jour par jour, recalcule après chaque dépense et propose des plans de rattrapage. Application Flutter hors ligne, application web et back-office d'administration sur une API NestJS modulaire.",
+    "fullDescription": "Rythmo est une application de budget quotidien pensée pour Madagascar (ariary). Elle répartit le budget du mois jour par jour selon le rythme hebdomadaire de la personne, recalcule après chaque dépense, simule un achat avant qu'il soit fait et propose des plans de rattrapage après un dépassement — jamais activés sans son accord. Le moteur financier est en TypeScript pur, avec des montants entiers et une répartition au plus fort reste (103 tests unitaires) ; il ne vit que dans l'API et les clients affichent simplement ce que le serveur renvoie. L'application Flutter (clean architecture par fonctionnalité) fonctionne hors ligne avec une file d'attente rejouable et une fréquence de synchronisation réglable, et partage un même design avec l'application web installable en React/Vite. Un back-office (React 19, Tailwind 4, TanStack Query) gère les utilisateurs avec pagination côté serveur, les offres et prix Premium, les codes promo (pourcentage, montant fixe ou jours d'essai offerts), un tableau de bord avec graphiques et un journal d'audit, avec des jetons administrateur séparés et des droits par rôle. L'API (NestJS 11, Prisma 6, PostgreSQL sur Supabase avec sécurité par ligne) suit une clean architecture modulaire avec des DTO dans des fichiers séparés, et est déployée sur Render.",
+    "tags": [
+      "Flutter",
+      "NestJS",
+      "PostgreSQL",
+      "Prisma",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Clean Architecture",
+      "Offline-first",
+      "Supabase",
+      "Render",
+      "PWA"
+    ],
+    "image": "images/projects/rythmo/overview.webp",
+    "images": [
+      {
+        "url": "images/projects/rythmo/overview.webp",
+        "description": "Le back-office et l'application mobile côte à côte"
+      },
+      {
+        "url": "images/projects/rythmo/mobile_day.webp",
+        "description": "Application mobile : planning du mois, budget du jour et série de jours dans le budget"
+      },
+      {
+        "url": "images/projects/rythmo/mobile_coach.webp",
+        "description": "Application mobile : historique des dépenses, plans de rattrapage et simulation d'une dépense"
+      },
+      {
+        "url": "images/projects/rythmo/admin_dashboard.webp",
+        "description": "Back-office : tableau de bord, indicateurs et graphiques"
+      },
+      {
+        "url": "images/projects/rythmo/admin_users.webp",
+        "description": "Back-office : gestion des utilisateurs paginée, avec recherche et filtres"
+      },
+      {
+        "url": "images/projects/rythmo/admin_pricing.webp",
+        "description": "Back-office : offres Premium, prix et codes promo"
+      }
+    ],
+    "link": null,
+    "github": null,
+    "type": "personal",
+    "note": 10
+  },
+  {
     "id": "educore",
     "title": "EduCore – Système de gestion académique",
     "description": "Plateforme de gestion académique multi-établissements : inscriptions, notes, bulletins, présences, finance, RH et plus.",

@@ -1,5 +1,56 @@
 [
   {
+    "id": "rythmo",
+    "title": "Rythmo – Daily Budget Coach",
+    "description": "A budget coach that spreads your month day by day, recalculates after every expense and proposes recovery plans. Offline-first Flutter app, web app and admin back-office on a modular NestJS API.",
+    "fullDescription": "Rythmo is a daily-budget app built for Madagascar (Ariary). It spreads the monthly budget day by day according to the user's weekly rhythm, recalculates after every expense, simulates a purchase before it is made and proposes recovery plans after an overspend — never activated without the user's consent. The financial engine is pure TypeScript with integer money and largest-remainder allocation (103 unit tests) and lives only in the API; the clients simply display what the server returns. The Flutter app (feature-based clean architecture) works offline with a replayable outbox and a configurable sync frequency, and shares one design with the installable React/Vite web app. A back-office (React 19, Tailwind 4, TanStack Query) manages users with server-side pagination, Premium offers and prices, promotion codes (percentage, fixed amount or free trial days), a dashboard with charts and an audit log, with separate admin tokens and role-based permissions. The API (NestJS 11, Prisma 6, PostgreSQL on Supabase with row-level security) follows a modular clean architecture with separate DTO files and is deployed on Render.",
+    "tags": [
+      "Flutter",
+      "NestJS",
+      "PostgreSQL",
+      "Prisma",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS",
+      "Clean Architecture",
+      "Offline-first",
+      "Supabase",
+      "Render",
+      "PWA"
+    ],
+    "image": "images/projects/rythmo/overview.webp",
+    "images": [
+      {
+        "url": "images/projects/rythmo/overview.webp",
+        "description": "Back-office and mobile app side by side"
+      },
+      {
+        "url": "images/projects/rythmo/mobile_day.webp",
+        "description": "Mobile app: monthly planning, today's budget and progress streak"
+      },
+      {
+        "url": "images/projects/rythmo/mobile_coach.webp",
+        "description": "Mobile app: expense history, recovery plans and spending simulation"
+      },
+      {
+        "url": "images/projects/rythmo/admin_dashboard.webp",
+        "description": "Back-office: dashboard with KPIs and charts"
+      },
+      {
+        "url": "images/projects/rythmo/admin_users.webp",
+        "description": "Back-office: paginated user management with search and filters"
+      },
+      {
+        "url": "images/projects/rythmo/admin_pricing.webp",
+        "description": "Back-office: Premium offers, prices and promotion codes"
+      }
+    ],
+    "link": null,
+    "github": null,
+    "type": "personal",
+    "note": 10
+  },
+  {
     "id": "educore",
     "title": "EduCore – Academic Management System",
     "description": "Multi-institution academic management platform: enrollment, grades, report cards, attendance, finance, HR and more.",
