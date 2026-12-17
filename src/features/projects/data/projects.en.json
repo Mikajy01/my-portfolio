@@ -284,35 +284,40 @@
   },
   {
     "id": "rock-paper-scissors-online",
-    "title": "Rock Paper Scissors – Online Multiplayer",
-    "description": "Online multiplayer game using WebSockets, with private room creation and interactive sound effects.",
-    "fullDescription": "A multiplayer Rock-Paper-Scissors web game developed as a personal project to experiment with WebSockets and real-time communication. Players can create a private game and invite a friend via a unique code. Once both players are connected, the game begins with instant synchronization of choices. The game features fun sound effects for wins and losses, enhancing the overall user experience.",
+    "title": "Rock Paper Scissors – 3D Online Game",
+    "description": "A 3D Rock-Paper-Scissors game: play solo against a bot or challenge a friend in real time over WebSockets, with animated 3D models.",
+    "fullDescription": "A full 3D rebuild of a Rock-Paper-Scissors game. The three moves are now animated 3D models, rendered in real time in the browser with Three.js and React Three Fiber (WebGL). Two game modes are available: an instant solo match against a bot with no connection required, and a real-time multiplayer mode where you create a private room and invite a friend to join via a unique code. Real-time communication relies on WebSockets (Socket.IO), with instant synchronization of choices, score tracking (wins, losses, ties) and combat animations that stage the clash between the two moves.",
     "tags": [
-      "JavaScript",
+      "React",
+      "Three.js",
+      "React Three Fiber",
+      "3D / WebGL",
       "WebSockets",
       "Socket.IO",
       "Real-time",
-      "Multiplayer Game",
-      "Frontend",
-      "Backend"
+      "Multiplayer"
     ],
     "image": "images/projects/rps/home.webp",
     "images": [
       {
         "url": "images/projects/rps/home.webp",
-        "description": "Game homepage"
+        "description": "Homepage with the 3D models (rock, paper, scissors)"
       },
       {
         "url": "images/projects/rps/game_start.webp",
-        "description": "Start of a game with a friend"
+        "description": "Choosing a move in 3D during a match against the bot"
       },
       {
         "url": "images/projects/rps/winning.webp",
-        "description": "Victory screen"
+        "description": "Victory screen: scissors cut the paper"
       },
       {
         "url": "images/projects/rps/loosing.webp",
-        "description": "Defeat screen"
+        "description": "Defeat screen: paper covers the rock"
+      },
+      {
+        "url": "images/projects/rps/multiplayer.webp",
+        "description": "Multiplayer mode: create or join a private room with a code"
       }
     ],
     "link": "https://ppc-frontend-mb.onrender.com/",

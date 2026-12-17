@@ -284,39 +284,44 @@
   },
   {
     "id": "rock-paper-scissors-online",
-    "title": "Pierre Papier Ciseaux – Jeu en ligne",
-    "description": "Jeu multijoueur en ligne utilisant WebSockets, avec création de partie privée et sons interactifs.",
-    "fullDescription": "Jeu web multijoueur de Pierre-Papier-Ciseaux développé comme projet personnel pour expérimenter les WebSockets et la communication temps réel. Les joueurs peuvent créer une partie privée et inviter un ami à la rejoindre via un code unique. Une fois les deux joueurs connectés, la partie commence avec synchronisation instantanée des choix. Le jeu inclut des effets sonores amusants pour la victoire et la défaite, améliorant l’expérience utilisateur.",
+    "title": "Pierre Papier Ciseaux – Jeu 3D en ligne",
+    "description": "Jeu de Pierre-Papier-Ciseaux en 3D : affrontez un bot en solo ou défiez un ami en temps réel via WebSockets, avec des modèles 3D animés.",
+    "fullDescription": "Refonte complète en 3D d’un jeu de Pierre-Papier-Ciseaux. Les trois coups sont désormais représentés par des modèles 3D animés, rendus en temps réel dans le navigateur avec Three.js et React Three Fiber (WebGL). Deux modes de jeu sont proposés : une partie solo instantanée contre un bot, sans connexion requise, et un mode multijoueur en temps réel où l’on crée une partie privée puis invite un ami à la rejoindre via un code unique. La communication temps réel repose sur les WebSockets (Socket.IO), avec synchronisation instantanée des choix, suivi du score (victoires, défaites, nuls) et animations de combat mettant en scène l’affrontement des deux coups.",
     "tags": [
-      "JavaScript",
+      "React",
+      "Three.js",
+      "React Three Fiber",
+      "3D / WebGL",
       "WebSockets",
       "Socket.IO",
       "Temps réel",
-      "Jeu multijoueur",
-      "Frontend",
-      "Backend"
+      "Multijoueur"
     ],
     "image": "images/projects/rps/home.webp",
     "images": [
       {
         "url": "images/projects/rps/home.webp",
-        "description": "Page d'accueil du jeu"
+        "description": "Page d'accueil avec les modèles 3D (pierre, papier, ciseaux)"
       },
       {
         "url": "images/projects/rps/game_start.webp",
-        "description": "Début d'une partie avec un ami"
+        "description": "Sélection d'un coup en 3D lors d'une partie contre le bot"
       },
       {
         "url": "images/projects/rps/winning.webp",
-        "description": "Écran de victoire"
+        "description": "Écran de victoire : les ciseaux découpent le papier"
       },
       {
         "url": "images/projects/rps/loosing.webp",
-        "description": "Écran de défaite"
+        "description": "Écran de défaite : le papier étouffe la pierre"
+      },
+      {
+        "url": "images/projects/rps/multiplayer.webp",
+        "description": "Mode multijoueur : créer ou rejoindre une partie privée via un code"
       }
     ],
     "link": "https://ppc-frontend-mb.onrender.com/",
-    "github": "https://github.com/Mikajy01/pierre-papier-ciseaux.git  ",
+    "github": "https://github.com/Mikajy01/pierre-papier-ciseaux.git",
     "type": "personal",
     "note": 8
   },
